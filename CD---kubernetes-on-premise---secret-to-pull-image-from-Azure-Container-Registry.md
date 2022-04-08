@@ -31,7 +31,7 @@ ImagePullSecrets:
 `az acr credential show --n **acr-name**`
 
 **Example Output:**
-
+<pre>
 {
   "passwords": [
     {
@@ -45,7 +45,7 @@ ImagePullSecrets:
   ],
   "username": "usrname-ACR"
 }
-
+</pre>
 ### **Login to kubernetes-on-premise server**
 `ssh user-name@xxx.xxx.xxx.xxx`
 
