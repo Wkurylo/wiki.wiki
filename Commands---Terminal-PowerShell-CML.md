@@ -1,3 +1,3 @@
 Terminal
 
-`$ history -c`
+`$ history -c`  // clear commands history
