@@ -1,0 +1,3 @@
+Terminal
+
+`$ history -c`
