@@ -5,9 +5,10 @@ CoreDNS became the default DNS service for Kubernetes 1.13+ onwards.
 `microk8s enable dns:1.1.1.1`
 
 `microk8s kubectl -n kube-system edit configmap/coredns`
+**Example output**
 
-`apiVersion: v1`
-`data:`
+`apiVersion: v1`\
+`data:`\
   `Corefile: ".:53 {\n    errors\n    health {\n      lameduck 5s\n    }\n    ready\n`
     `\   log . {\n      class error\n    }\n    kubernetes cluster.local in-addr.arpa`
     `ip6.arpa {\n      pods insecure\n      fallthrough in-addr.arpa ip6.arpa\n    }\n`
