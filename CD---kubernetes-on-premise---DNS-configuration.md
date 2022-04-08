@@ -91,3 +91,6 @@ metadata:
 </pre>
 
 `microk8s disable dns`
+
+Resources:\
+* https://microk8s.io/docs/addon-dns
