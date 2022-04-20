@@ -5,7 +5,7 @@
 * move before break philosophy
   * every 100ms(default) or 400ms(max) each node update its "cost" table. Thanks to that it knows best/fastest route between nodes. It is done by sending "test" Beacon over IPv6 to surrounding nodes and measuring time of send/receive Beacon.
 * only limitation (possibility to connect node to LAN network - more connected to LAN the better)
-* If unit has two radios (2.4GHz and 5 GHz) than automatically faster connection will be used to communicate with next node. The node is NEVER sending message over two radios over two frequency at same time.
+* If unit has two radios (2.4GHz and 5 GHz) than automatically faster connection will be used to communicate with next node. The node is NEVER sending message over two radios/frequency at same time.
 
 ### Antenna Polarity
 Vertical antenna has electron inside moving UP and DOWN. The speed of movement of electrons determines frequency of anntena.
