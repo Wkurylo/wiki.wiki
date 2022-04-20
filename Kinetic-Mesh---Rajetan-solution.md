@@ -77,6 +77,9 @@ Enemies of Signal Quality:
 
 ### Automatic Protocol Tunneling (APT) - LAN integration/cable in Rajetan
 * 802.3 (Eth standard) - this standard don't like getting same message from different units.
-  * Election base process - making one APT as master (highest MAC address of device become master automatically) rest connected to LAN become Slaves
+  * Election base process - making one NODE as master (highest MAC address of device become master automatically) rest connected to LAN become Slaves
+    * can be done manually by rising APT above 100 (default value) or lowering (below 100). Higher APT become master
+    * Master become Ingress service
+    * if u connect spontaneously extra NODE to LAN will not change MASTER unless u reboot devices or select in settings "Automatic election"
   * LAN connected Nodes will communicate ONLY via LAN (no matter of the measured costs)
   * Data from Wireless NODES will go thought Master NODE of wire network. Master become Gateway between Wireless and Wire network. Master taking care of capsulation and encapsulation of data.
