@@ -76,10 +76,13 @@ Enemies of Signal Quality:
 * Higher frequency, shorter wave length more weather(rain) interfere (drop of rain is same size as 60Ghz wave length) 
 
 ### Automatic Protocol Tunneling (APT) - LAN integration/cable in Rajetan
-* 802.3 (Eth standard) - this standard don't like getting same message from different units.
+* 802.3 (Eth standard) - this standard don't like getting same message from different units. That is why u have Gateway/Master election process.
   * Election base process - making one NODE as master (highest MAC address of device become master automatically) rest connected to LAN become Slaves
     * can be done manually by rising APT above 100 (default value) or lowering (below 100). Higher APT become master
-    * Master become Ingress service
+    * Master become Ingress service (master of APT Group)
     * if u connect spontaneously extra NODE to LAN will not change MASTER unless u reboot devices or select in settings "Automatic election"
+    * Re-election process takes in default settings 45 seconds (app is down for 45 seconds)
+      * in keepalive section can be reduced below 1 second
+      * 45 is default for StP protocol ( Spanning Tree Protocol - which prevent loops)
   * LAN connected Nodes will communicate ONLY via LAN (no matter of the measured costs)
   * Data from Wireless NODES will go thought Master NODE of wire network. Master become Gateway between Wireless and Wire network. Master taking care of capsulation and encapsulation of data.
