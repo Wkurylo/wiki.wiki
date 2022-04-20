@@ -1,5 +1,8 @@
 ### Kinetic Mesh
 
+**Rajetan operate in network layer 2**<br>
+**To connect two networks we can use Ingress service**
+
 * No base station
 * all nodes talks to each others
 * move before break philosophy
@@ -45,3 +48,26 @@ As distance gets longer the Frensel Zone gest wider and longer.
 
 nLos NEAR Line of sight -> If something gets to F1 zone
 NLos NON Line of sight -> If something gets to F2 zone
+
+### Signal
+
+RSL / RSSI
+
+Parameters which matters:
+* Tx signal (prediction of range)
+* RSL (Receive signal level) : -40dBm : -90dBm (bad quality)
+* Signal to Noise Ration - Interference level (noise in communication) : shall be below 100 dBm
+  * Higher noise higher transmit power shall be of the Radio
+  * 20 - shit, 40 - great
+
+![image](https://user-images.githubusercontent.com/24981564/164215644-342225b3-fed9-4d43-af06-1c3d04e3e8c2.png)
+
+![image](https://user-images.githubusercontent.com/24981564/164215680-69634f5d-4c49-4772-9635-234e236b02ab.png)
+
+Enemies of Signal Quality:
+* cable loss (1 meter of coax cable (400) is 1dBi/meter) 
+* Noise
+* Muttipaths (reflection of signal)
+* Distance
+* Obstruction
+* Higher frequency, shorter wave length more weather(rain) interfere (drop of rain is same size as 60Ghz wave length) 
