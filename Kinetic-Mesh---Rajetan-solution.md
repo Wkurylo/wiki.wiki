@@ -96,7 +96,7 @@ Recommendation:
 * 2.4 GHz as connection Node - Device
 * 5 GHz as Node - Node
 
-** Warning: The radio will not detect not-connected antenna. Specific radio has to be switched off in software in case of antenna damage or lack of antenna. Otherwise the radio card will burn out. **
+**Warning: The radio will not detect not-connected antenna. Specific radio has to be switched off in software in case of antenna damage or lack of antenna. Otherwise the radio card will burn out.**
 
 **What Rajetan needs to connect:**
 * Network name
