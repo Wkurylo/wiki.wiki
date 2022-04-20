@@ -37,3 +37,11 @@ If carrier frequ is 54000 and bandwidth set to 20 than Carrier frequ has 54020 -
 Ideal channel plan:
 * each frequency is separated by 10% or 5mHz of spacing (to not overlap)
 
+### Fresnel Zone
+Fresnel zone (Electro-magnetic field) is being created between two connected nodes(antennas). The shape depends on distance and frequency.
+As distance gets longer the Frensel Zone gest wider and longer.
+
+![image](https://user-images.githubusercontent.com/24981564/164200262-4e7d562d-e341-4e1e-8597-d6e14b3e9261.png)
+
+nLos NEAR Line of sight -> If something gets to F1 zone
+NLos NON Line of sight -> If something gets to F2 zone
