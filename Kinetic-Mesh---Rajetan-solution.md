@@ -86,3 +86,14 @@ Enemies of Signal Quality:
       * 45 is default for StP protocol ( Spanning Tree Protocol - which prevent loops)
   * LAN connected Nodes will communicate ONLY via LAN (no matter of the measured costs)
   * Data from Wireless NODES will go thought Master NODE of wire network. Master become Gateway between Wireless and Wire network. Master taking care of capsulation and encapsulation of data.
+
+### Troubleshooting, installation
+Types of connection Rajetan supports:
+* Peer to Peer (Node to Node)
+* Device connection (Node to device/PC) - aprox 30meters - depends on antenna in device
+
+Recommendation:
+* 2.4 GHz as connection Node - Device
+* 5 GHz as Node - Node
+
+** Warning: The radio will not detect not-connected antenna. Specific radio has to be switched off in software in case of antenna damage or lack of antenna. Otherwise the radio card will burn out. **
