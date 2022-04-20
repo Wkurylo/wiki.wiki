@@ -66,8 +66,17 @@ Parameters which matters:
 
 Enemies of Signal Quality:
 * cable loss (1 meter of coax cable (400) is 1dBi/meter) 
+  * 27 dBm - 100mw
+  * 24 dBm - 50 mw
+  * every 3dB lose is halfling power 
 * Noise
-* Muttipaths (reflection of signal)
+* Multipaths (reflection of signal)
 * Distance
 * Obstruction
 * Higher frequency, shorter wave length more weather(rain) interfere (drop of rain is same size as 60Ghz wave length) 
+
+### Automatic Protocol Tunneling (APT) - LAN integration/cable in Rajetan
+* 802.3 (Eth standard) - this standard don't like getting same message from different units.
+  * Election base process - making one APT as master (highest MAC address of device become master automatically) rest connected to LAN become Slaves
+  * LAN connected Nodes will communicate ONLY via LAN (no matter of the measured costs)
+  * Data from Wireless NODES will go thought Master NODE of wire network. Master become Gateway between Wireless and Wire network. Master taking care of capsulation and encapsulation of data.
