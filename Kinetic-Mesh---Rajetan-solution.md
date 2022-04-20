@@ -97,3 +97,9 @@ Recommendation:
 * 5 GHz as Node - Node
 
 ** Warning: The radio will not detect not-connected antenna. Specific radio has to be switched off in software in case of antenna damage or lack of antenna. Otherwise the radio card will burn out. **
+
+** What Rajetan needs to connect: **
+* Network name
+* Subnet
+* Channel number (channel broadbands can be different 20/40/80/etc)
+* Network key (shared key between Nodes), Access key is for logging to administer panel (cryptoofficer, admin, viewer)
