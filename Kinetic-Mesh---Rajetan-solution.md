@@ -140,4 +140,6 @@ Why do we use VLANs
 * Convenience (dont view all devices at one time connected to single VLAN)
 
 ![image](https://user-images.githubusercontent.com/24981564/164444606-7da993ab-a930-4e80-b1c0-480ae34f6cba.png)
+![image](https://user-images.githubusercontent.com/24981564/164445623-08bddc4c-d6cc-406a-8fde-fb9fd9c7b20d.png)
 
+* Before hitting SAVE make sure that your PC is operation on same VLAN as settings or configure VLAN1 Management VLAN
