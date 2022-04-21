@@ -111,6 +111,4 @@ Recommendation:
 ![image](https://user-images.githubusercontent.com/24981564/164409373-958225aa-79c9-45c6-acb1-64db5a9a6ab6.png)
 ![image](https://user-images.githubusercontent.com/24981564/164410563-e649570e-684f-4cfb-837a-ba72f651e86e.png)
 ![image](https://user-images.githubusercontent.com/24981564/164418027-4b7de567-475f-447e-9cdf-1299e12308a1.png)
-* Multicast data - eg. video. More cameras, higher Mpbs. (10 cameras = 39Mbps). Healthy balance: 54 Mbps If u get camera view freeze, frames drops, etc. Check this settings.
-* Singlecast data - 
-
+<br>* Multicast data - Same data being received by many nodes eg. video. More cameras, higher Mpbs. (10 cameras = 39Mbps). Healthy balance: 54 Mbps If u get camera view freeze, frames drops, etc. Check this settings.
