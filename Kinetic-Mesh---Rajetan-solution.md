@@ -118,6 +118,7 @@ Recommendation:
 **Access Point Enablement**
 
 <br>
+
 * If you want to enable clients connect to Node, change following setting. Best idea is to set it on 5 Ghz and keep 2.4 for Node-Node.
 
 * If anyone is connected to that Node you can see green buddy on network topology and in tab clients.
