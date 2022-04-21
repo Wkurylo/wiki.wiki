@@ -152,3 +152,9 @@ Why do we use VLANs
 
 ![image](https://user-images.githubusercontent.com/24981564/164446866-662f6405-2179-463d-aee1-c075dee4c1a2.png)
 
+**Alarms/Warnings handling**
+
+![image](https://user-images.githubusercontent.com/24981564/164447680-7f21be1f-6b96-4779-a94a-7b6a270b4fea.png)
+![image](https://user-images.githubusercontent.com/24981564/164448256-9bf5a84d-a590-4106-b54a-a3695cc5cc19.png)
+
+
