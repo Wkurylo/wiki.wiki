@@ -144,6 +144,11 @@ Why do we use VLANs
 
 * Before hitting SAVE make sure that your PC is operation on same VLAN as settings or configure VLAN1 Management VLAN
 
-**Setting up Management VLAN **
+**Setting up Management VLAN**
 
 ![image](https://user-images.githubusercontent.com/24981564/164446622-2c137e82-267c-4c0d-a5d4-c37f3d7970a7.png)
+
+* than configure eth settings for VLAN
+
+![image](https://user-images.githubusercontent.com/24981564/164446866-662f6405-2179-463d-aee1-c075dee4c1a2.png)
+
