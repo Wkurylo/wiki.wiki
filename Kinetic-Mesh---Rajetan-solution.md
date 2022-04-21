@@ -58,7 +58,7 @@ Parameters which matters:
 * RSL (Receive signal level) : -40dBm : -90dBm (bad quality)
 * Signal to Noise Ration - Interference level (noise in communication) : shall be below 100 dBm
   * Higher noise higher transmit power shall be of the Radio
-  * 20 - shit, 40 - great
+  * -20 - shit, -40 - better, -100 - great
 
 ![image](https://user-images.githubusercontent.com/24981564/164215644-342225b3-fed9-4d43-af06-1c3d04e3e8c2.png)
 
