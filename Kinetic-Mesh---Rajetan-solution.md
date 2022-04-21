@@ -114,10 +114,13 @@ Recommendation:
 <br>
 * Multicast data - Same data being received by many nodes eg. video. More cameras, higher Mpbs. (10 cameras = 39Mbps). Healthy balance: 54 Mbps If u get camera view freeze, frames drops, etc. Check this settings.
 <br>
+
 **Access Point Enablement**
+
 <br>
 * If you want to enable clients connect to Node, change following setting. Best idea is to set it on 5 Ghz and keep 2.4 for Node-Node.
 * If anyone is connected to that Node you can see green buddy on network topology and in tab clients.
+
 ![image](https://user-images.githubusercontent.com/24981564/164427418-8d13c2ad-3418-479c-88a0-adb1d1b67214.png)
 ![image](https://user-images.githubusercontent.com/24981564/164428239-e1855537-2143-4720-bf69-851238e75888.png)
 
