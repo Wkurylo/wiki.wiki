@@ -126,3 +126,7 @@ Recommendation:
 ![image](https://user-images.githubusercontent.com/24981564/164427418-8d13c2ad-3418-479c-88a0-adb1d1b67214.png)
 ![image](https://user-images.githubusercontent.com/24981564/164428239-e1855537-2143-4720-bf69-851238e75888.png)
 
+**APT Election**
+
+![image](https://user-images.githubusercontent.com/24981564/164429421-2e2d671f-72b3-412e-a283-cfaa493e1fa1.png)
+
