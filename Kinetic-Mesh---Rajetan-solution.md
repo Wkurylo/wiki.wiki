@@ -131,3 +131,13 @@ Recommendation:
 
 ![image](https://user-images.githubusercontent.com/24981564/164429421-2e2d671f-72b3-412e-a283-cfaa493e1fa1.png)
 
+**VLAN's**
+
+Why do we use VLANs
+
+* Priorisation
+* Segregation (security) - different management level between application
+* Convenience (dont view all devices at one time connected to single VLAN)
+
+![image](https://user-images.githubusercontent.com/24981564/164444606-7da993ab-a930-4e80-b1c0-480ae34f6cba.png)
+
