@@ -103,3 +103,9 @@ Recommendation:
 * Subnet
 * Channel number (channel broadbands can be different 20/40/80/etc)
 * Network key (shared key between Nodes), Access key is for logging to administer panel (cryptoofficer, admin, viewer)
+
+### Hands On
+![image](https://user-images.githubusercontent.com/24981564/164408043-aacde680-1403-4bf1-894e-0b308f1a114b.png)
+![image](https://user-images.githubusercontent.com/24981564/164406366-961aa00c-d74c-4bc5-a17e-0708e16e12fb.png)
+
+
