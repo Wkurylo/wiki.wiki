@@ -47,6 +47,7 @@ As distance gets longer the Frensel Zone gest wider and longer.
 ![image](https://user-images.githubusercontent.com/24981564/164200262-4e7d562d-e341-4e1e-8597-d6e14b3e9261.png)
 
 nLos NEAR Line of sight -> If something gets to F1 zone
+
 NLos NON Line of sight -> If something gets to F2 zone
 
 ### Signal
