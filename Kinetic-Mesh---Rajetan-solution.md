@@ -143,3 +143,7 @@ Why do we use VLANs
 ![image](https://user-images.githubusercontent.com/24981564/164445623-08bddc4c-d6cc-406a-8fde-fb9fd9c7b20d.png)
 
 * Before hitting SAVE make sure that your PC is operation on same VLAN as settings or configure VLAN1 Management VLAN
+
+**Setting up Management VLAN **
+
+![image](https://user-images.githubusercontent.com/24981564/164446622-2c137e82-267c-4c0d-a5d4-c37f3d7970a7.png)
