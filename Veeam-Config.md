@@ -1,5 +1,6 @@
 https://calculator.veeam.com/vbr/ <br>
 https://rps.dewin.me/
+https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
 
 ## Veeam Backup Server
 D:// 200 GB as QNAP with explicit connection to SCU-31
@@ -18,7 +19,8 @@ If we wish to see backups status via Veeam backup Enterprise manager it has to b
 ### Steeps:
 * Install Veeam Backup and Replication Console on appropriate Server.
 This will act as orchestration for all solution. While installation is performed:
-* add PC(Veeam Agent Computers) which has to backed up -> Inventory/Physical infrastructure/Individual computer/fill IP and credential to login 
+* add PC(Veeam Agent Computers) which has to backed up -> Inventory/Physical infrastructure/Individual computer/fill IP and credential to login
+* * USER 
 
 ### Veeam Agent:
 * Installation:
