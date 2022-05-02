@@ -1,7 +1,3 @@
-https://calculator.veeam.com/vbr/ <br>
-https://rps.dewin.me/ <br>
-https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110 <br>
-
 ## Veeam Backup Server
 D:// 200 GB as QNAP with explicit connection to SCU-31
 
@@ -70,3 +66,9 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 ### **TODO:**
 
 * Install Veeam Backup and Replication Console on my PC and connect with VBR with ETO user name
+* Roles : https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
+
+### **Resources:**
+https://calculator.veeam.com/vbr/ <br>
+https://rps.dewin.me/ <br>
+https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110 <br>
