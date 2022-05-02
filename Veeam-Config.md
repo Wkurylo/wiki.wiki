@@ -64,7 +64,7 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * Local PC (without connection to Veeam Backup Enterpise Manager) can run on free version of Veeam
 * VBS -> can push installation of Veeam Agents or generate Veem Agents installation packages with instruction
 * IF you run Veeam Agent on standalone PC (without connection to VBEManager) have to use exe file form veeam webside
-* logs check `Get-Content "C:\Windows\System32\LogFiles\Firewall\pfirewall.log" -Wait | Select-String 10.204.6.1`
+* logs check of firewall `Get-Content "C:\Windows\System32\LogFiles\Firewall\pfirewall.log" -Wait | Select-String 10.204.6.1`
 
 ### **Boat installation:**
 
