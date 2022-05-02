@@ -1,7 +1,6 @@
 ## Veeam Backup Server
-D:// 200 GB as QNAP with explicit connection to SCU-31
 
-Orchestration of setup is made by Veeam Backup Server.
+Orchestration of setup is made by Veeam Backup Server/VBS.
 First steep is installation of VBS , ALWAYS.
 From that point following components has to be connected:
 * SQL Database (which user?) or use SQL Express which is going to be created while installing the VBS.
