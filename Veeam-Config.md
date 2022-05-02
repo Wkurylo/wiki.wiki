@@ -13,14 +13,14 @@ From that point following components has to be connected:
 * Veeam Backup Enterpise Manager with SQL (stand alone or express).
  
 * Installation: `VeeamAvailabilitySuite_v11a_20220421`
-* * download : [latest_version](https://www.veeam.com/download_add_packs/data-center-availability-suite/vas11/)
+  * download : [latest_version](https://www.veeam.com/download_add_packs/data-center-availability-suite/vas11/)
 * File format: REFS, Allocation unit size: 64K (Windows)
 * Initial setup:
-* * 1 Full backup with 11 Incremental backups (store the delta only)
-* * * Full backup - first backup after job being activated & fist Sunday of January
-* * * Incremental - Every first Sunday of Month
+  * 1 Full backup with 11 Incremental backups (store the delta only)
+   * Full backup - first backup after job being activated & fist Sunday of January
+   * Incremental - Every first Sunday of Month
 NOTE : If new Full backup has been created, all previous ones are going to be deleted.
-* * Possibility to restore to each backup point
+  * Possibility to restore to each backup point
 
 ### Veeam Agents (Windows)
 
@@ -32,6 +32,7 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * Type > Individual computers
 * Computers > add by IP with username/passwords -> with Administrator privilege's // USER
 * Options > rescan protection group (ping....) // Distribution server (out VBS) // Advanced and set "Limit bandwidth to 50 MB/s")
+
 <br> **Installation manually on PC's** <br>
 * Type > Computers with pre-installed agents
 * Generate installation file
@@ -40,6 +41,18 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 <br> **Installation standalone version:** <br>
 * download [latest_version](https://www.veeam.com/windows-backup-download.html?ad=downloads)
 * This is decentralized/standalone version - No license required. Backup can be stored on local storage, only.
+
+### Jobs
+
+![image](https://user-images.githubusercontent.com/24981564/166248422-acc08a1f-5f25-425c-a288-b167d56e8df8.png)
+
+* Job Mode > Server // managed by backup server
+* Computers > choose Group created before of "Add" with IP/username/password (Administrator privilege's of the user)
+* backup Mode > Entire Computer
+* storage > retention: 12 / restore point
+  * Advanced: backup: create active full backup automatically : 1 per year
+* Schedule > Monthly, first Sunday of Month
+
 
 ### **Tips:**
 
@@ -53,3 +66,7 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * Have on stick `VeeamAvailabilitySuite_v11a_20220421` available (10GB)
 * Have on stick Veeam Agent for standalone PC's
 * license file generated
+
+### **TODO:**
+
+* Install Veeam Backup and Beplication Console on my PC and connect with VBR with ETO user name
