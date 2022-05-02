@@ -26,7 +26,7 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * Install Veeam Backup and Replication Console on appropriate Server.
 This will act as orchestration for all solution. While installation is performed:
 * add PC(Veeam Agent Computers) which has to backed up -> Inventory/Physical infrastructure/Individual computer/fill IP and credential to login
-* * USER 
+* * USER / password (with Administrator privilege's)
 
 ### Veeam Agent:
 * Installation:
