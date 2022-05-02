@@ -12,4 +12,5 @@ D:// 200 GB as QNAP with explicit connection to SCU-31
 * * Possibility to restore to each backup point
 
 
-
+Tips:
+* Local PC (without connection to Veeam Backup Enterpise manager) can run on free version
