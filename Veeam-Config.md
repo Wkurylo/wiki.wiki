@@ -74,8 +74,13 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 
 ### **TODO:**
 
-* Install Veeam Backup and Replication Console on my PC and connect with VBR with ETO (Veeam Backup Operator) user name
-* Roles : https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
+* Create Backups of set protection Group
+* **SIMULATION**: Install Veeam Backup and Replication Console on my PC and connect with VBR with ETO (Veeam Backup Operator) user name
+ * Roles : https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
+* Install Veeam on Veeam Backup Enterprise manager (2166)
+ * check backup status
+* Install Veeam Linux Repository Server
+* **SIMULATION**: Generate Veeam Agent Computer from VBS
 
 ### **Resources:**
 https://calculator.veeam.com/vbr/ <br>
