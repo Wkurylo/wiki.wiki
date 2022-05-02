@@ -4,6 +4,10 @@ https://rps.dewin.me/
 ## Veeam Backup Server
 D:// 200 GB as QNAP with explicit connection to SCU-31
 
+Orchestration of setup is performed by Veeam Backup Server.
+After installation of VBS, SQL Database has to be connected (which user?) and connection to Veeam Agents + Veeam Backup Enterpise Manager.
+If we wish to see backups status via Veeam backup Enterprise manager it has to bet up as physical PC
+ 
 ### 1st steep
 * Installation: `VeeamAvailabilitySuite_v11a_20220421`
 * * download : [latest_version](https://www.veeam.com/download_add_packs/data-center-availability-suite/vas11/)
