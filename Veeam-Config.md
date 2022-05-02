@@ -81,6 +81,7 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * **SIMULATION**: Install Veeam Backup and Replication Console on my PC and connect with VBR with ETO (Veeam Backup Operator) user name
  * Roles : https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
 * **SIMULATION**: Generate Veeam Agent Computer installer from VBS (where can it be done)
+* where are logs ?
 
 ### **Performed:**
 
