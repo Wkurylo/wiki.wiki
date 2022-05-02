@@ -34,12 +34,12 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * Options > rescan protection group (ping....) // Distribution server (out VBS) // Advanced and set "Limit bandwidth to 50 MB/s")
 <br> **Installation manually on PC's** <br>
 * Type > Computers with pre-installed agents
+* Generate installation file
+* Install generated files on host as per readme (generated with exe files)
 
-**Installation:**
-
-* * download [latest_version](https://www.veeam.com/windows-backup-download.html?ad=downloads)
-* * centralized - is for the ones managed by Veeam backup Enterprise Manager / required license
-* * decentralized - standalone - Free/No license required. Backup can be stored on local storage
+<br> **Installation standalone version:** <br>
+* download [latest_version](https://www.veeam.com/windows-backup-download.html?ad=downloads)
+* This is decentralized/standalone version - No license required. Backup can be stored on local storage, only.
 
 ### **Tips:**
 
