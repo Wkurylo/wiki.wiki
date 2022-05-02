@@ -47,7 +47,16 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * backup Mode > Entire Computer
 * storage > retention: 12 / restore point
   * Advanced: backup: create active full backup automatically : 1 per year
-* Schedule > Monthly, first Sunday of Month
+
+![image](https://user-images.githubusercontent.com/24981564/166250043-915f6c44-8de4-4657-abd9-2e02c2165661.png)
+![image](https://user-images.githubusercontent.com/24981564/166250125-77d9df11-e711-4518-a545-27773d42d36c.png)
+![image](https://user-images.githubusercontent.com/24981564/166250191-8de5744b-6163-42aa-8a79-d9a0219253ac.png)
+![image](https://user-images.githubusercontent.com/24981564/166250293-0953e2e1-82fb-4867-8d9a-d4a013332fc8.png)
+![image](https://user-images.githubusercontent.com/24981564/166250359-ec9bc5f7-ecdd-496c-8470-a2b25ff2e16f.png)
+
+* Schedule > Monthly, first Sunday of Month -> for one of these 12
+
+![image](https://user-images.githubusercontent.com/24981564/166250427-24732eb3-0bc4-4971-bf81-8983cfe2de4f.png)
 
 
 ### **Tips:**
