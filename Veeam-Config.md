@@ -1,11 +1,11 @@
 https://calculator.veeam.com/vbr/ <br>
-https://rps.dewin.me/
-https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
+https://rps.dewin.me/ <br>
+https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110 <br>
 
 ## Veeam Backup Server
 D:// 200 GB as QNAP with explicit connection to SCU-31
 
-Orchestration of setup is performed by Veeam Backup Server.
+Orchestration of setup is made by Veeam Backup Server.
 First steep is installation of VBS , ALWAYS.
 From that point following components has to be connected:
 * SQL Database (which user?) or use SQL Express which is going to be created while installing the VBS.
@@ -41,6 +41,7 @@ This will act as orchestration for all solution. While installation is performed
 * Local PC (without connection to Veeam Backup Enterpise Manager) can run on free version of Veeam
 * VBS -> can push installation of Veeam Agents or generate Veem Agents installation packages with instruction
 * IF you run Veeam Agent on standalone PC (without connection to VBEManager) have to use exe file form veeam webside
+* logs check `Get-Content "C:\Windows\System32\LogFiles\Firewall\pfirewall.log" -Wait | Select-String 10.204.6.1`
 
 ### **Boat installation:**
 
