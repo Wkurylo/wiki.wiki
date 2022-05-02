@@ -9,7 +9,7 @@ Orchestration of setup is made by Veeam Backup Server.
 First steep is installation of VBS , ALWAYS.
 From that point following components has to be connected:
 * SQL Database (which user?) or use SQL Express which is going to be created while installing the VBS.
-* Veeam Agents - as Security Group
+* Veeam Agents - as Protection Group
 * Veeam Backup Enterpise Manager with SQL (stand alone or express).
  
 * Installation: `VeeamAvailabilitySuite_v11a_20220421`
@@ -22,13 +22,18 @@ From that point following components has to be connected:
 NOTE : If new Full backup has been created, all previous ones are going to be deleted.
 * * Possibility to restore to each backup point
 
-### Steeps:
-* Install Veeam Backup and Replication Console on appropriate Server.
-This will act as orchestration for all solution. While installation is performed:
-* add PC(Veeam Agent Computers) which has to backed up -> Inventory/Physical infrastructure/Individual computer/fill IP and credential to login
-* * USER / password (with Administrator privilege's)
+### Veeam Agents (Windows)
 
-### Veeam Agent:
+* add PC(Veeam Agent Computers) which has to backed up -> Inventory/Physical infrastructure/Individual computer/fill IP and credential to login
+
+![image](https://user-images.githubusercontent.com/24981564/166246619-438f34bb-ddd8-46c8-b010-e07644dbffa1.png)
+
+<br> **Installation via VBS** <br>
+* Type > Individual computers
+* Computers > add by IP with username/passwords -> with Administrator privilege's // USER
+* Options > rescan protection group (ping....) // Distribution server (out VBS) // Advanced and set "Limit bandwidth to 50 MB/s")
+<br> **Installation manually on PC's** <br>
+* Type > Computers with pre-installed agents
 
 **Installation:**
 
