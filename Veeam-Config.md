@@ -85,7 +85,7 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 ### **Performed:**
 
 * Installation and setup of VBS
-  * Protection Group with connection test -> port 100005 from Veeam Agents to VBS blocked
+  * Protection Group with connection test -> port 10005 from Veeam Agents to VBS blocked
 * Setup of SQL Express database with VBS
 
 ### **Resources:**
