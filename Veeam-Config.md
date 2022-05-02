@@ -35,7 +35,7 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * Install generated files on host as per readme (generated with exe files)
 
 <br> **Installation standalone version:** <br>
-* download [latest_version](https://www.veeam.com/windows-backup-download.html?ad=downloads)
+* download [latest_version](https://www.veeam.com/windows-endpoint-server-backup-free.html?ad=downloads)
 * This is decentralized/standalone version - No license required. Backup can be stored on local storage, only.
 
 ### Jobs
@@ -81,3 +81,4 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 https://calculator.veeam.com/vbr/ <br>
 https://rps.dewin.me/ <br>
 https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110 <br>
+https://www.veeam.com/kb1932 <br>
