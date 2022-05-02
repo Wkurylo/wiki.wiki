@@ -69,4 +69,4 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 
 ### **TODO:**
 
-* Install Veeam Backup and Beplication Console on my PC and connect with VBR with ETO user name
+* Install Veeam Backup and Replication Console on my PC and connect with VBR with ETO user name
