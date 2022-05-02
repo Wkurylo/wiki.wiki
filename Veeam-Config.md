@@ -6,14 +6,20 @@ https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
 D:// 200 GB as QNAP with explicit connection to SCU-31
 
 Orchestration of setup is performed by Veeam Backup Server.
-After installation of VBS, SQL Database has to be connected (which user?) and connection to Veeam Agents + Veeam Backup Enterpise Manager.
-If we wish to see backups status via Veeam backup Enterprise manager it has to bet up as physical PC
+First steep is installation of VBS , ALWAYS.
+From that point following components has to be connected:
+* SQL Database (which user?) or use SQL Express which is going to be created while installing the VBS.
+* Veeam Agents - as Security Group
+* Veeam Backup Enterpise Manager with SQL (stand alone or express).
  
 * Installation: `VeeamAvailabilitySuite_v11a_20220421`
 * * download : [latest_version](https://www.veeam.com/download_add_packs/data-center-availability-suite/vas11/)
 * File format: REFS, Allocation unit size: 64K (Windows)
 * Initial setup:
 * * 1 Full backup with 11 Incremental backups (store the delta only)
+* * * Full backup - first backup after job being activated & fist Sunday of January
+* * * Incremental - Every first Sunday of Month
+NOTE : If new Full backup has been created, all previous ones are going to be deleted.
 * * Possibility to restore to each backup point
 
 ### Steeps:
