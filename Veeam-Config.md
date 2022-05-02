@@ -29,15 +29,21 @@ This will act as orchestration for all solution. While installation is performed
 * * USER / password (with Administrator privilege's)
 
 ### Veeam Agent:
-* Installation:
+
+**Installation:**
+
 * * download [latest_version](https://www.veeam.com/windows-backup-download.html?ad=downloads)
 * * centralized - is for the ones managed by Veeam backup Enterprise Manager / required license
 * * decentralized - standalone - Free/No license required. Backup can be stored on local storage
-**Tips:**
+
+### **Tips:**
+
 * Local PC (without connection to Veeam Backup Enterpise Manager) can run on free version of Veeam
 * VBS -> can push installation of Veeam Agents or generate Veem Agents installation packages with instruction
 * IF you run Veeam Agent on standalone PC (without connection to VBEManager) have to use exe file form veeam webside
-**Boat installation:**
+
+### **Boat installation:**
+
 * Have on stick `VeeamAvailabilitySuite_v11a_20220421` available (10GB)
 * Have on stick Veeam Agent for standalone PC's
 * license file generated
