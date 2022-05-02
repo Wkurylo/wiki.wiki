@@ -15,7 +15,7 @@ D:// 200 GB as QNAP with explicit connection to SCU-31
 Veeam Agent:
 * Installation:
 * * download [latest_version](https://www.veeam.com/windows-backup-download.html?ad=downloads)
-* * centralized - is for the ones managed by Veeam backup Enterprise Manager / required licence
-* * decentralized - standalone - Free
+* * centralized - is for the ones managed by Veeam backup Enterprise Manager / required license
+* * decentralized - standalone - Free/No license required. Backup can be stored on local storage
 Tips:
 * Local PC (without connection to Veeam Backup Enterpise manager) can run on free version
