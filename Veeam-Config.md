@@ -3,6 +3,10 @@
 ## General
 
 Veeam Backup/VBS is an orchestration tool for all of the components.
+Licence : same licence file for VBS and VBEnterpriseManager
+
+![image](https://user-images.githubusercontent.com/24981564/166416410-186adc65-147f-4d53-b2eb-13bd0e0b9486.png)
+
 
 ## How to deploy (steps)
 
@@ -20,6 +24,7 @@ From that point following components has to be connected:
 * Installation: `VeeamAvailabilitySuite_v11a_20220421`
   * download : [latest_version](https://www.veeam.com/download_add_packs/data-center-availability-suite/vas11/)
 * File format of storage: REFS, Allocation unit size: 64K (Windows)
+* Mount unziped file, than navigate to Setup
 * Initial setup:
    * 1 Full backup with 11 Incremental backups (store the delta only)
    * Full backup - first backup after job being activated & fist Sunday of January
@@ -72,6 +77,13 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * Schedule > Monthly, first Sunday of Month -> for one of these 12
 
 ![image](https://user-images.githubusercontent.com/24981564/166250427-24732eb3-0bc4-4971-bf81-8983cfe2de4f.png)
+
+## Veeam Backup Enterprise Manager (Windows)
+
+* Installation: `VeeamAvailabilitySuite_v11a_20220421`
+  * download : [latest_version](https://www.veeam.com/download_add_packs/data-center-availability-suite/vas11/)
+* File format of storage: REFS, Allocation unit size: 64K (Windows)
+* Mount unzipped file, than navigate to Setup
 
 
 ## **Tips:**
