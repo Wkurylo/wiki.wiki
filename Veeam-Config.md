@@ -52,7 +52,8 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 ![image](https://user-images.githubusercontent.com/24981564/166429621-b1fc807b-e251-4d15-bf56-64d58f92dfcd.png)
 ![image](https://user-images.githubusercontent.com/24981564/166429653-53877486-bd03-4aaa-8f4a-5cbf59e5404f.png)
 
-* If you wish to store config file in other location (for restore). You have to take the file manually and save it somewhere
+* If you wish to store config file in other location (for restore). You have to take the file manually and save it somewhere <br>
+NOTE! No posibility to save this file automatically on OneDrive, etc (for time being...)
 
 ![image](https://user-images.githubusercontent.com/24981564/166429747-87e43054-7bc4-437a-9f65-ccad34bf24af.png)
 
