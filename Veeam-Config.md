@@ -1,17 +1,27 @@
-## Veeam Backup Server
+# Backup and disaster recovery - PoC
 
-Orchestration of setup is made by Veeam Backup Server/VBS.
+## General
+
+Veeam Backup/VBS is an orchestration tool for all of the components.
+
+## How to deploy (steps)
+
 First steep is installation of VBS , ALWAYS.
 From that point following components has to be connected:
-* SQL Database (which user?) or use SQL Express which is going to be created while installing the VBS.
+
+* SQL Database
+  * If standalone : prepare user with privilege's
+  * use SQL Express which is going to be created while installation of the VBS.
 * Veeam Agents - as Protection Group
 * Veeam Backup Enterpise Manager with SQL (stand alone or express).
- 
+
+## Veeam Backup/VBS
+
 * Installation: `VeeamAvailabilitySuite_v11a_20220421`
   * download : [latest_version](https://www.veeam.com/download_add_packs/data-center-availability-suite/vas11/)
-* File format: REFS, Allocation unit size: 64K (Windows)
+* File format of storage: REFS, Allocation unit size: 64K (Windows)
 * Initial setup:
-  * 1 Full backup with 11 Incremental backups (store the delta only)
+   * 1 Full backup with 11 Incremental backups (store the delta only)
    * Full backup - first backup after job being activated & fist Sunday of January
    * Incremental - Every first Sunday of Month
 NOTE : If new Full backup has been created, all previous ones are going to be deleted.
