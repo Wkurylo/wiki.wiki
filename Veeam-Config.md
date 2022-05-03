@@ -6,9 +6,9 @@
 * License : same license file for VBS and VB Enterprise Manager <br>
 * Installation of VBS and VBEM on C:// <br>
 * Installation of SQL Express on C:// <br>
+  * on SQL we save datalogs of job performed and config file (with all VBS installation data)
 
 ![image](https://user-images.githubusercontent.com/24981564/166416410-186adc65-147f-4d53-b2eb-13bd0e0b9486.png)
-
 
 ## How to deploy (steps)
 
@@ -19,7 +19,7 @@ From that point following components has to be connected:
   * If standalone : prepare user with privilege's
   * use SQL Express which is going to be created while installation of the VBS.
 * Veeam Agents - as Protection Group
-* Veeam Backup Enterpise Manager with SQL (stand alone or express).
+* Veeam Backup Enterprise Manager with SQL (stand alone or express) - Webservice with metadata of all backups done (not storing actual restore points)
 
 ## Veeam Backup/VBS
 
@@ -39,6 +39,24 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 **Incremental backup**: backing up ONLY the files which has been modified or added after Full backup being done. Less RAM and CPU is being utilized of Veeam Agent.
 
 **Synthetic backup**: Backup is done by VBS with merging LAST Full backup with incremental backups(delta's) OR last synthetic with incremental backups(deltas). Synthetic do not utilize RAM or CPU of Veeam Agent but ... as is done by merging file ... the file corruption can happen.  
+
+## Redundancy and restore
+
+* Backups and restore points are being saved in "Backup Repositories" specified in VBS
+
+![image](https://user-images.githubusercontent.com/24981564/166429475-8240d943-38aa-443b-b4af-0a9a700db8fa.png)
+
+* Configuration of VBS is stored in configfile in "Backup Repositories" specified in VBS with password for encryption of the file
+* Select top left icon and select "Configuration backup"
+
+![image](https://user-images.githubusercontent.com/24981564/166429621-b1fc807b-e251-4d15-bf56-64d58f92dfcd.png)
+![image](https://user-images.githubusercontent.com/24981564/166429653-53877486-bd03-4aaa-8f4a-5cbf59e5404f.png)
+
+* If you wish to store config file in other location (for restore). You have to take the file manually and save it somewhere
+
+![image](https://user-images.githubusercontent.com/24981564/166429747-87e43054-7bc4-437a-9f65-ccad34bf24af.png)
+
+**Path to file**: D:\Backup\VeeamConfigBackup\SRV-SH-SCU-31
 
 ## Veeam Agents (Windows)
 
