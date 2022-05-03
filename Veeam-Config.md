@@ -3,7 +3,8 @@
 ## General
 
 Veeam Backup/VBS is an orchestration tool for all of the components.
-Licence : same licence file for VBS and VBEnterpriseManager
+
+License : same license file for VBS and VB Enterprise Manager
 
 ![image](https://user-images.githubusercontent.com/24981564/166416410-186adc65-147f-4d53-b2eb-13bd0e0b9486.png)
 
