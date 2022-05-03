@@ -149,7 +149,7 @@ https://host_name:9443/!configuration
 * IF you run Veeam Agent on standalone PC (without connection to VBEManager) have to use exe file form veeam webside
 * logs check of firewall `Get-Content "C:\Windows\System32\LogFiles\Firewall\pfirewall.log" -Wait | Select-String 10.204.6.1`
 * **LOGS**: C:\ProgramData\Veeam\Backup\Agent_Backup_Job_OT <br>
-* logs check in CMD `Get-Content "C:\ProgramData\Veeam\Backup\Agent_Backup_Job_OT\10.204.6.1\Task.10.204.6.1.log" -Wait`
+  * logs check in CMD `Get-Content "C:\ProgramData\Veeam\Backup\Agent_Backup_Job_OT\10.204.6.1\Task.10.204.6.1.log" -Wait`
 
 ## **Boat installation:**
 
