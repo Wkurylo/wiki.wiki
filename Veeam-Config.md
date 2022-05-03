@@ -27,6 +27,10 @@ From that point following components has to be connected:
 NOTE : If new Full backup has been created, all previous ones are going to be deleted.
   * Possibility to restore to each backup point
 
+**Full backup**: backup is being performed on actual PC utilizing RAM and CPU of Veeam Agent.
+**Incremental backup**: backing up ONLY the files which has been modified or added after Full backup being done. Less RAM and CPU is being utilized of Veeam Agent.
+**Synthetic backup**: Backup is done by VBS with merging LAST Full backup with incremental backups(delta's) OR last synthetic with incremental backups(deltas). Synthetic do not utilize RAM or CPU of Veeam Agent but ... as is done by merging file ... the file corruption can happen.  
+
 ## Veeam Agents (Windows)
 
 * add PC(Veeam Agent Computers) which has to backed up -> Inventory/Physical infrastructure/Individual computer/fill IP and credential to login
