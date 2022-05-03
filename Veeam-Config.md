@@ -179,6 +179,9 @@ https://host_name:9443/!configuration
  * Roles : https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
 * How to restore PC with Veeam
 * Copy of JOB to Linux repo
+@ What is that settings:
+![image](https://user-images.githubusercontent.com/24981564/166468693-9374ed66-a286-4628-aa50-23f4630023bd.png)
+
 
 ## **Performed:**
 
