@@ -140,8 +140,9 @@ NOTE! No posibility to save this file automatically on OneDrive, etc (for time b
 ### Setting up
 https://host_name:9443/!configuration
 
-1. Add Backup Server with IP of VBS and username of Windows account with domain ( while installing VBS
-2. Stop on VBS PC in Services : Veeam backup service
+1. Add Backup Server with IP of VBS and username of Windows account
+
+![image](https://user-images.githubusercontent.com/24981564/166444715-aef9a1de-db42-479e-ab75-4b3a4eaed129.png)
 
 ### Troubleshooting
 * netstat -a | findstr LISTENING // check port which the PC is listening to
@@ -166,10 +167,10 @@ https://host_name:9443/!configuration
 
 ## **TODO:**
 
-* Create Backups of set protection Group (10005) - W
+* Create Backups of set protection Group (10005)
 * Install Veeam on Veeam Backup Enterprise manager (2166)
- * check backup status - W
-* Install Veeam Linux Repository Server -W
+ * check backup status
+* Install Veeam Linux Repository Server
 * **SIMULATION**: Install Veeam Backup and Replication Console on my PC and connect with VBR with ETO (Veeam Backup Operator) user name
  * Roles : https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
 
