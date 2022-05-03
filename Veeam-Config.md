@@ -39,6 +39,13 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 
 **Synthetic backup**: Backup is done by VBS with merging LAST Full backup with incremental backups(delta's) OR last synthetic with incremental backups(deltas). Synthetic do not utilize RAM or CPU of Veeam Agent but ... as is done by merging file ... the file corruption can happen.  
 
+## Adding additional Backup Repository for repos
+
+> Backup Infrastructure > Backup Repositories > Add Repository (Left - Top icon)
+
+![image](https://user-images.githubusercontent.com/24981564/166433545-23841d58-db25-4aca-ab8f-ded86247ec24.png)
+
+
 ## Redundancy and restore
 
 * Backups and restore points are being saved in "Backup Repositories" specified in VBS
