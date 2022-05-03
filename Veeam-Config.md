@@ -62,7 +62,7 @@ NOTE! No posibility to save this file automatically on OneDrive, etc (for time b
 ### Restoring configuration of VBS (all passwords, protection groups, jobs:
 * Install VBS on new Boat
 * attach SQL (SQL Express)
-* go to Configuration backup (top left icon) and select "Restore the configuration file to Server". Specify the path to configfile and put password  you setup while creating configfile
+* go to Configuration backup (top left icon) and select "**Restore the configuration backup to this Server**". Specify the path to configfile and put password  you setup while creating configfile
 
 ![image](https://user-images.githubusercontent.com/24981564/166429621-b1fc807b-e251-4d15-bf56-64d58f92dfcd.png)
 ![image](https://user-images.githubusercontent.com/24981564/166429653-53877486-bd03-4aaa-8f4a-5cbf59e5404f.png)
