@@ -44,10 +44,11 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 We are going to use Linux Repository
 
 > Setup Linux server (Ubuntu)
-  * as per external PDF instruction "Linux Hardened Repo"
+  * as per external PDF instruction "Linux Hardened Repo".  DONOT disable SSH before attaching repo in VBS
 > Backup Infrastructure > Backup Repositories > Add Repository (Left - Top icon)
 
 ![image](https://user-images.githubusercontent.com/24981564/166433545-23841d58-db25-4aca-ab8f-ded86247ec24.png)
+
 
 ## Redundancy and restore
 
