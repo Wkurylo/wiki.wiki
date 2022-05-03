@@ -1,7 +1,6 @@
 # Backup and disaster recovery - PoC
 
 ## General
-
 * Veeam Backup/VBS is an orchestration tool for all of the components. <br>
 * License : same license file for VBS and VB Enterprise Manager <br>
 * Installation of VBS and VBEM on C:// <br>
@@ -149,7 +148,8 @@ https://host_name:9443/!configuration
 * VBS -> can push installation of Veeam Agents or generate Veem Agents installation packages with instruction
 * IF you run Veeam Agent on standalone PC (without connection to VBEManager) have to use exe file form veeam webside
 * logs check of firewall `Get-Content "C:\Windows\System32\LogFiles\Firewall\pfirewall.log" -Wait | Select-String 10.204.6.1`
-**LOGS**: C:\ProgramData\Veeam\Backup\Agent_Backup_Job_OT <br>
+* **LOGS**: C:\ProgramData\Veeam\Backup\Agent_Backup_Job_OT <br>
+* logs check in CMD `Get-Content "C:\ProgramData\Veeam\Backup\Agent_Backup_Job_OT\10.204.6.1\Task.10.204.6.1.log" -Wait`
 
 ## **Boat installation:**
 
