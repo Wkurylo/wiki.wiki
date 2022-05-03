@@ -41,10 +41,13 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 
 ## Adding additional Backup Repository for repos
 
+We are going to use Linux Repository
+
+> Setup Linux server (Ubuntu)
+  * as per external PDF instruction "Linux Hardened Repo"
 > Backup Infrastructure > Backup Repositories > Add Repository (Left - Top icon)
 
 ![image](https://user-images.githubusercontent.com/24981564/166433545-23841d58-db25-4aca-ab8f-ded86247ec24.png)
-
 
 ## Redundancy and restore
 
@@ -103,7 +106,7 @@ NOTE! No posibility to save this file automatically on OneDrive, etc (for time b
 
 ![image](https://user-images.githubusercontent.com/24981564/166426708-04c3f8a0-8107-4801-82a3-3befdaa06fbd.png)
 
-* Files are bing generated and saved in C://temp
+* Files are being generated and saved in C://temp
 * Install generated files on host as per readme (generated with exe files)
 
 <br> **Installation standalone version:** <br>
@@ -173,6 +176,7 @@ https://host_name:9443/!configuration
 * Install Veeam Linux Repository Server
 * **SIMULATION**: Install Veeam Backup and Replication Console on my PC and connect with VBR with ETO (Veeam Backup Operator) user name
  * Roles : https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
+* How to restore PC with Veeam
 
 ## **Performed:**
 
