@@ -59,6 +59,14 @@ NOTE! No posibility to save this file automatically on OneDrive, etc (for time b
 
 **Path to file**: D:\Backup\VeeamConfigBackup\SRV-SH-SCU-31
 
+Restoring configuration of VBS (all passwords, protection groups, jobs:
+* Install VBS on new Boat
+* attach SQL (SQL Express)
+* go to Configuration backup (top left icon) and select "restore". Specify the path to configfile and put password  you setup while creating configfile
+
+![image](https://user-images.githubusercontent.com/24981564/166429747-87e43054-7bc4-437a-9f65-ccad34bf24af.png)
+
+
 ## Veeam Agents (Windows)
 
 * add PC(Veeam Agent Computers) which has to backed up -> Inventory/Physical infrastructure/Individual computer/fill IP and credential to login
