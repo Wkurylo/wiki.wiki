@@ -149,6 +149,7 @@ https://host_name:9443/!configuration
 * VBS -> can push installation of Veeam Agents or generate Veem Agents installation packages with instruction
 * IF you run Veeam Agent on standalone PC (without connection to VBEManager) have to use exe file form veeam webside
 * logs check of firewall `Get-Content "C:\Windows\System32\LogFiles\Firewall\pfirewall.log" -Wait | Select-String 10.204.6.1`
+**LOGS**: C:\ProgramData\Veeam\Backup\Agent_Backup_Job_OT <br>
 
 ## **Boat installation:**
 
@@ -165,9 +166,6 @@ https://host_name:9443/!configuration
 * **SIMULATION**: Install Veeam Backup and Replication Console on my PC and connect with VBR with ETO (Veeam Backup Operator) user name
  * Roles : https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
 
-* **SIMULATION**: Generate Veeam Agent Computer installer from VBS (where can it be done)
-* D drive 200 GB in REFS -> is it for SQL Express
-
 ## **Performed:**
 
 * Installation and setup of VBS
@@ -179,4 +177,3 @@ https://calculator.veeam.com/vbr/ <br>
 https://rps.dewin.me/ <br>
 https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110 <br>
 https://www.veeam.com/kb1932 <br>
-LOGS: C:\ProgramData\Veeam\Backup\Agent_Backup_Job_OT <br>
