@@ -178,6 +178,7 @@ https://host_name:9443/!configuration
 * **SIMULATION**: Install Veeam Backup and Replication Console on my PC and connect with VBR with ETO (Veeam Backup Operator) user name
  * Roles : https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
 * How to restore PC with Veeam
+* Copy of JOB to Linux repo
 
 ## **Performed:**
 
