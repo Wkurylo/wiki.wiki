@@ -2,9 +2,9 @@
 
 ## General
 
-Veeam Backup/VBS is an orchestration tool for all of the components.
-
-License : same license file for VBS and VB Enterprise Manager
+Veeam Backup/VBS is an orchestration tool for all of the components. <br>
+License : same license file for VBS and VB Enterprise Manager <br>
+Installation of VBS and VBEM on C:// <br>
 
 ![image](https://user-images.githubusercontent.com/24981564/166416410-186adc65-147f-4d53-b2eb-13bd0e0b9486.png)
 
@@ -24,7 +24,7 @@ From that point following components has to be connected:
 
 * Installation: `VeeamAvailabilitySuite_v11a_20220421`
   * download : [latest_version](https://www.veeam.com/download_add_packs/data-center-availability-suite/vas11/)
-* File format of storage: REFS, Allocation unit size: 64K (Windows)
+* Repo for backups (D:// 200GB) with data format:  REFS, Allocation unit size: 64K (Windows)
 * Mount unziped file, than navigate to Setup
 * Initial setup:
    * 1 Full backup with 11 Incremental backups (store the delta only)
@@ -51,8 +51,24 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * Options > rescan protection group (ping....) // Distribution server (out VBS) // Advanced and set "Limit bandwidth to 50 MB/s")
 
 <br> **Installation manually on PC's** <br>
+* Inventory > select the group in Physical Infrastructure
+
+![image](https://user-images.githubusercontent.com/24981564/166426258-9ae96b8a-2f7e-4571-b332-b1a183a79611.png)
+
+* Right click > Properties
 * Type > Computers with pre-installed agents
-* Generate installation file
+
+![image](https://user-images.githubusercontent.com/24981564/166426369-03857976-fd5f-43cc-9e21-4deddbdd6ca1.png)
+
+* Packages > select "Microsoft Windows package" and destination folder to save installation file (e.g C://temp)
+
+![image](https://user-images.githubusercontent.com/24981564/166426599-7f07e204-c35a-415b-975b-93c574cd2c6e.png)
+
+* Advcanced > Limit bandwidth consumption to 50 Mb/s
+
+![image](https://user-images.githubusercontent.com/24981564/166426708-04c3f8a0-8107-4801-82a3-3befdaa06fbd.png)
+
+* Files are bing generated and saved in C://temp
 * Install generated files on host as per readme (generated with exe files)
 
 <br> **Installation standalone version:** <br>
@@ -86,6 +102,17 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * File format of storage: REFS, Allocation unit size: 64K (Windows)
 * Mount unzipped file, than navigate to Setup
 
+### Setting up
+https://host_name:9443/!configuration
+
+1. Add Backup Server with IP of VBS and username of Windows account with domain ( while installing VBS
+2. Stop on VBS PC in Services : Veeam backup service
+
+### Troubleshooting
+* netstat -a | findstr LISTENING // check port which the PC is listening to
+* ncat -l 9392 // to check the traffic coming on port 9392
+
+
 
 ## **Tips:**
 
@@ -102,14 +129,14 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 
 ## **TODO:**
 
-* Create Backups of set protection Group
+* Create Backups of set protection Group (10005) - W
 * Install Veeam on Veeam Backup Enterprise manager (2166)
- * check backup status
-* Install Veeam Linux Repository Server
+ * check backup status - W
+* Install Veeam Linux Repository Server -W
 * **SIMULATION**: Install Veeam Backup and Replication Console on my PC and connect with VBR with ETO (Veeam Backup Operator) user name
  * Roles : https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
+
 * **SIMULATION**: Generate Veeam Agent Computer installer from VBS (where can it be done)
-* where are logs ?
 * D drive 200 GB in REFS -> is it for SQL Express
 
 ## **Performed:**
@@ -123,3 +150,4 @@ https://calculator.veeam.com/vbr/ <br>
 https://rps.dewin.me/ <br>
 https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110 <br>
 https://www.veeam.com/kb1932 <br>
+LOGS: C:\ProgramData\Veeam\Backup\Agent_Backup_Job_OT <br>
