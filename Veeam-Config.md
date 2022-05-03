@@ -27,7 +27,7 @@ From that point following components has to be connected:
 NOTE : If new Full backup has been created, all previous ones are going to be deleted.
   * Possibility to restore to each backup point
 
-### Veeam Agents (Windows)
+## Veeam Agents (Windows)
 
 * add PC(Veeam Agent Computers) which has to backed up -> Inventory/Physical infrastructure/Individual computer/fill IP and credential to login
 
@@ -47,7 +47,7 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 * download [latest_version](https://www.veeam.com/windows-endpoint-server-backup-free.html?ad=downloads)
 * This is decentralized/standalone version - No license required. Backup can be stored on local storage, only.
 
-### Jobs
+## Jobs setup in VBS
 
 ![image](https://user-images.githubusercontent.com/24981564/166248422-acc08a1f-5f25-425c-a288-b167d56e8df8.png)
 
@@ -68,20 +68,20 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 ![image](https://user-images.githubusercontent.com/24981564/166250427-24732eb3-0bc4-4971-bf81-8983cfe2de4f.png)
 
 
-### **Tips:**
+## **Tips:**
 
 * Local PC (without connection to Veeam Backup Enterpise Manager) can run on free version of Veeam
 * VBS -> can push installation of Veeam Agents or generate Veem Agents installation packages with instruction
 * IF you run Veeam Agent on standalone PC (without connection to VBEManager) have to use exe file form veeam webside
 * logs check of firewall `Get-Content "C:\Windows\System32\LogFiles\Firewall\pfirewall.log" -Wait | Select-String 10.204.6.1`
 
-### **Boat installation:**
+## **Boat installation:**
 
 * Have on stick `VeeamAvailabilitySuite_v11a_20220421` available (10GB)
 * Have on stick Veeam Agent for standalone PC's
 * license file generated
 
-### **TODO:**
+## **TODO:**
 
 * Create Backups of set protection Group
 * Install Veeam on Veeam Backup Enterprise manager (2166)
@@ -91,14 +91,15 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
  * Roles : https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110
 * **SIMULATION**: Generate Veeam Agent Computer installer from VBS (where can it be done)
 * where are logs ?
+* D drive 200 GB in REFS -> is it for SQL Express
 
-### **Performed:**
+## **Performed:**
 
 * Installation and setup of VBS
   * Protection Group with connection test -> port 10005 from Veeam Agents to VBS blocked
 * Setup of SQL Express database with VBS
 
-### **Resources:**
+## **Resources:**
 https://calculator.veeam.com/vbr/ <br>
 https://rps.dewin.me/ <br>
 https://helpcenter.veeam.com/docs/backup/vsphere/users_roles.html?ver=110 <br>
