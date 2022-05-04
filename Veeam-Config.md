@@ -47,6 +47,8 @@ We are going to use Linux Repository
   * as per external PDF instruction "Linux Hardened Repo".  DONOT disable SSH before attaching repo in VBS
 > Backup Infrastructure > Backup Repositories > Add Repository (Left - Top icon)
 
+# **?? How to Add backup Job / backup Disk**
+
 ![image](https://user-images.githubusercontent.com/24981564/166433545-23841d58-db25-4aca-ab8f-ded86247ec24.png)
 
 
