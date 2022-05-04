@@ -28,6 +28,10 @@ From that point following components has to be connected:
 * Mount unziped file, than navigate to Setup
 * Initial setup:
 
+## Short term retention policy vs Long term retention policy (GFS)
+* ST: max storage <2 - 999> retention points/days
+* GFS will create Full Synthetic or Active Backup with flag GFS - independent backup chain.
+
 ## Short-Term Retention Policy
 [Short-Term Retention Policy](https://helpcenter.veeam.com/docs/backup/vsphere/backup_copy_simple_retention.html?ver=110)
 
@@ -51,6 +55,10 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 ![image](https://user-images.githubusercontent.com/24981564/166637668-4e061f85-b4e2-49a7-a006-81310c3443be.png)
 ![image](https://user-images.githubusercontent.com/24981564/166637706-dfcfa136-5992-47f8-b441-51ea9d4acbb6.png)
 
+To set this up, navigate to Advanced and select of GPS shall be Synthetic or Active and select when shall it be done.
+This is going to create additional backup chain with flag GFS (without incremental - just standalone Full Backup)
+
+![image](https://user-images.githubusercontent.com/24981564/166642695-9d2d849c-905e-4ab8-9037-03c59deffdc8.png)
 
 
 ## Adding additional Backup Repository for repos
