@@ -39,6 +39,15 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 
 **Synthetic backup**: Backup is done by VBS with merging LAST Full backup with incremental backups(delta's) OR last synthetic with incremental backups(deltas). Synthetic do not utilize RAM or CPU of Veeam Agent but ... as is done by merging file ... the file corruption can happen.  
 
+![image](https://user-images.githubusercontent.com/24981564/166637510-974231a5-d106-4a61-af17-c16d8a199308.png)
+
+## However in retention policy there is GFS configuration which has to be configured
+
+![image](https://user-images.githubusercontent.com/24981564/166637668-4e061f85-b4e2-49a7-a006-81310c3443be.png)
+![image](https://user-images.githubusercontent.com/24981564/166637706-dfcfa136-5992-47f8-b441-51ea9d4acbb6.png)
+
+
+
 ## Adding additional Backup Repository for repos
 
 We are going to use Linux Repository
