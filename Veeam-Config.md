@@ -27,6 +27,10 @@ From that point following components has to be connected:
 * Repo for backups (D:// 200GB) with data format:  REFS, Allocation unit size: 64K (Windows)
 * Mount unziped file, than navigate to Setup
 * Initial setup:
+
+## Short-Term Retention Policy
+Resources: [https://helpcenter.veeam.com/docs/backup/vsphere/backup_copy_simple_retention.html?ver=110](Short-Term Retention Policy)
+
    * 1 Full backup with 11 Incremental backups (store the delta only)
    * Full backup - first backup after job being activated & fist Sunday of January
    * Incremental - Every first Sunday of Month
@@ -41,7 +45,8 @@ NOTE : If new Full backup has been created, all previous ones are going to be de
 
 ![image](https://user-images.githubusercontent.com/24981564/166637510-974231a5-d106-4a61-af17-c16d8a199308.png)
 
-## However in retention policy there is GFS configuration which has to be configured
+## Long-Term Retention Policy (GFS)
+Resources: [https://helpcenter.veeam.com/docs/backup/vsphere/backup_copy_gfs.html?ver=110](Long-Term Retention Policy (GFS))
 
 ![image](https://user-images.githubusercontent.com/24981564/166637668-4e061f85-b4e2-49a7-a006-81310c3443be.png)
 ![image](https://user-images.githubusercontent.com/24981564/166637706-dfcfa136-5992-47f8-b441-51ea9d4acbb6.png)
