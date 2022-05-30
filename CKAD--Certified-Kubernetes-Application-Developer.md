@@ -1,5 +1,12 @@
 # Kuberentes : an open-source system for automating deployment, scaling, and management of containerized applications
 
+## Resource Recommendations
+* ["Large-Scale Cluster Management at Google with Borg"](https://ai.google/research/pubs/pub43438)
+* [John Wilkes talking about Borg and Kubernetes](https://www.gcppodcast.com/post/episode-46-borg-and-k8s-with-john-wilkes/)
+[Add the Kubernetes](https://www.gcppodcast.com/post/episode-46-borg-and-k8s-with-john-wilkes/) [community hangout](https://github.com/kubernetes/community) to your calendar
+* Community on [Slack](http://slack.kubernetes.io/) and go in the #kubernetes-users channel
+* Check out the [Stack Overflow community](https://stackoverflow.com/search?q=kubernetes)
+
 ## Kubernetes can be an integral part of Continuous Integration/Continuous Delivery (CI/CD), as it offers many of the necessary components.
 
 ### Continuous Integration
@@ -154,20 +161,40 @@ CNI is an emerging specification with associated libraries to write plugins that
 
 With CNI, you can write a network configuration file:
 
-`{`
-   `"cniVersion": "0.2.0",`
-   `"name": "mynet",`
-   `"type": "bridge",`
-   `"bridge": "cni0",`
-   `"isGateway": true,`
-   `"ipMasq": true,`
-   `"ipam": {`
-       `"type": "host-local",`
-       `"subnet": "10.22.0.0/16",`
-       `"routes": [`
-           `{ "dst": "0.0.0.0/0" }`
-            `]`
-   `}`
-`}`
+`{`<br>
+   `"cniVersion": "0.2.0",`<br>
+   `"name": "mynet",`<br>
+   `"type": "bridge",`<br>
+   `"bridge": "cni0",`<br>
+   `"isGateway": true,`<br>
+   `"ipMasq": true,`<br>
+   `"ipam": {`<br>
+       `"type": "host-local",`<br>
+       `"subnet": "10.22.0.0/16",`<br>
+       `"routes": [`<br>
+           `{ "dst": "0.0.0.0/0" }`<br>
+            `]`<br>
+   `}`<br>
+`}`<br>
 
 This configuration defines a standard Linux bridge named `cni0`, which will give out IP addresses in the subnet `10.22.0.0./16`. The bridge plugin will configure the network interfaces in the correct namespaces to define the container network properly. The main `README `of the [CNI GitHub repository](https://github.com/containernetworking/cni) has more information.
+
+## Pod-to-Pod Communication
+
+While a CNI plugin can be used to configure the network of a pod and provide a single IP per pod, CNI does not help you with pod-to-pod communication across nodes.
+
+The early requirement from Kubernetes was the following:
+
+All pods can communicate with each other across nodes.
+All nodes can communicate with all pods.
+No Network Address Translation (NAT).
+Basically, all IPs involved (nodes and pods) are routable without NAT. This can be achieved at the physical network infrastructure if you have access to it (e.g. GKE). Or, this can be achieved with a software defined overlay with solutions like:
+
+[Weave](https://www.weave.works/oss/net/)
+[Flannel](https://coreos.com/flannel/docs/latest/)
+[Calico](https://www.projectcalico.org/)
+[Cilium](https://cilium.io/).
+Most network plugins now support the use of Network Policies, which act as an internal firewall, limiting ingress and egress traffic.
+
+For more information see the ["Cluster Networking"](https://kubernetes.io/docs/concepts/cluster-administration/networking/) Documentation page or the list of [networking add-ons](https://kubernetes.io/docs/concepts/cluster-administration/addons/).
+
