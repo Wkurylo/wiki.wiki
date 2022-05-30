@@ -147,4 +147,27 @@ Support for dual-stack, IPv4 and IPv6 continues to increase with each release. F
 ![image](https://user-images.githubusercontent.com/24981564/170946301-954fb73a-bdf0-489b-94fa-ae18f8d2287f.png)
 ![image](https://user-images.githubusercontent.com/24981564/170946662-e2553df5-8730-434f-8695-5a3eafccfa1f.png)
 
+## CNI Network Configuration File
+To provide container networking, Kubernetes is standardizing on the [Container Network Interface (CNI)](https://github.com/containernetworking/cni) specification. As of v1.6.0, kubeadm (the Kubernetes cluster bootstrapping tool) uses CNI as the default network interface mechanism.
 
+CNI is an emerging specification with associated libraries to write plugins that configure container networking and remove allocated resources when the container is deleted. Its aim is to provide a common interface between the various networking solutions and container runtimes. As the CNI specification is language-agnostic, there are many plugins from Amazon ECS, to SR-IOV, to Cloud Foundry, and more.
+
+With CNI, you can write a network configuration file:
+
+`{`
+   `"cniVersion": "0.2.0",`
+   `"name": "mynet",`
+   `"type": "bridge",`
+   `"bridge": "cni0",`
+   `"isGateway": true,`
+   `"ipMasq": true,`
+   `"ipam": {`
+       `"type": "host-local",`
+       `"subnet": "10.22.0.0/16",`
+       `"routes": [`
+           `{ "dst": "0.0.0.0/0" }`
+            `]`
+   `}`
+`}`
+
+This configuration defines a standard Linux bridge named `cni0`, which will give out IP addresses in the subnet `10.22.0.0./16`. The bridge plugin will configure the network interfaces in the correct namespaces to define the container network properly. The main `README `of the [CNI GitHub repository](https://github.com/containernetworking/cni) has more information.
