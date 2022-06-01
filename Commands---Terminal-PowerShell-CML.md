@@ -1,6 +1,6 @@
 Terminal
 
-`$ history -c`  // clear commands history
+`$ history -c`  // clear commands history <br>
 netsh interface ipv4 show excludedportrange protocol=tcp // to check blocked ports...
 
 Linux
