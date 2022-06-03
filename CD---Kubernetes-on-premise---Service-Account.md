@@ -3,7 +3,7 @@
 
 **Used in this project:**
 
-- deployment server: svr-name / xxx.xxx.xxx.xxx
+- deployment server: host-name / xxx.xxx.xxx.xxx
   - user: userX
   - connection: ssh
 
@@ -11,7 +11,7 @@
 
 `ssh userX@xxx.xxx.xxx.xxx` <-> login to kubernetes-on-premise server
 
-**1.  Deployment server (svr-name / xxx.xxx.xxx.xxx)**
+**1.  Deployment server (host-name / xxx.xxx.xxx.xxx)**
 
 `microk8s kubectl create namespace **ns-name**`
 
