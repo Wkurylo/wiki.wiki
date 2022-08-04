@@ -43,20 +43,20 @@ Download from variable: `Build.SourcesDirectory C:\Agents\ProjectName\Web\_work\
 
 ### Docker images
 
-## Download image to local
+#### Download image to local
 `
 docker run --rm -it -v ${pwd}:/opt/build -w /opt/build pathToImage/sub/python-sdk:3.10.5 bash
 `
-Now u can run commands locally for testing, example:
+<br> **Now u can run commands locally for testing, example:**
 
-`
-root@xxx:/opt/build# pip install flake8
-root@xxx:/opt/build# flake8 . --verbose
 
-flake8.checker            MainProcess    194 INFO     Checking 2 files
-flake8.main.application   MainProcess    218 INFO     Finished running
-flake8.main.application   MainProcess    218 INFO     Reporting errors
-flake8.main.application   MainProcess    218 INFO     Found a total of 0 violations and reported 0
-`
+`root@xxx:/opt/build# pip install flake8`
+`root@xxx:/opt/build# flake8 . --verbose`
+
+`flake8.checker            MainProcess    194 INFO     Checking 2 files`
+`flake8.main.application   MainProcess    218 INFO     Finished running`
+`flake8.main.application   MainProcess    218 INFO     Reporting errors`
+`flake8.main.application   MainProcess    218 INFO     Found a total of 0 violations and reported 0`
+
 
 
