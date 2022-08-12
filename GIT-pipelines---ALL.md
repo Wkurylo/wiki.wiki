@@ -150,6 +150,12 @@ new="${orig/thi/}" # replace "thi" with empty
 ```bash
 sed -i '/text/d' ./filename
 ```
+### powershell task to print variables
+  - task: PowerShell@2
+    displayName: "Print env"
+    inputs:
+      targetType: inline
+      script: 'Get-ChildItem Env: | Sort Name'
 
 ### powershell filter / powershell where 
 if the result of the filter is a single item - powershell treats it as an object, not array. Need to explicitly make it array
