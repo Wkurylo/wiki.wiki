@@ -39,28 +39,28 @@
 ## version parser 
 ## nuget-template
 
-`  - bash: |<br>
-      export PACKAGES=$(find . -name \*.nupkg)<br>
-      declare -a PACKAGEARR=($PACKAGES)<br>
-      for pack in "${PACKAGEARR[@]}"<br>
-      do<br>
-        echo "Found nupkg file: $pack"<br>
-        if [[ $pack == *"symbols"* ]]; then<br>
-          echo "Symbols nuget, continue..."<br>
-        else<br>
-          # $pack example: ./src/Isb.Messaging.RabbitMQ/bin/Release/Isb.Messaging.RabbitMQ.1.6.3.nupkg<br>
-          version=$(echo $pack |egrep -o '[0-9].*[0-9].*[0-9]')<br>
-          # name="$(Build.Repository.Name)"<br>
-          name="${{ parameters.packageName }}"<br>
-          echo "Parse name: $name, version: $version"<br>
-          echo "##vso[task.setvariable variable=PackageName]$name"<br>
-          echo "##vso[task.setvariable variable=PackageVersion]$version"<br>
-          # there should be only one nupkg file<br>
-          break<br>
-        fi<br>
-      done<br>
-      echo "Package name: $(PackageName), version: $(PackageVersion)."<br>
-    displayName: 'Get package name and version'`<br>
+`  - bash: |`<br>
+      `export PACKAGES=$(find . -name \*.nupkg)`<br>
+      `declare -a PACKAGEARR=($PACKAGES)`<br>
+      `for pack in "${PACKAGEARR[@]}"`<br>
+      `do`<br>
+        `echo "Found nupkg file: $pack"`<br>
+        `if [[ $pack == *"symbols"* ]]; then`<br>
+          `echo "Symbols nuget, continue..."`<br>
+        `else`<br>
+          `# $pack example: ./src/Isb.Messaging.RabbitMQ/bin/Release/Isb.Messaging.RabbitMQ.1.6.3.nupkg`<br>
+          `version=$(echo $pack |egrep -o '[0-9].*[0-9].*[0-9]')`<br>
+          `# name="$(Build.Repository.Name)"`<br>
+          `name="${{ parameters.packageName }}"`<br>
+          `echo "Parse name: $name, version: $version"`<br>
+          `echo "##vso[task.setvariable variable=PackageName]$name"`<br>
+          `echo "##vso[task.setvariable variable=PackageVersion]$version"`<br>
+          `# there should be only one nupkg file`<br>
+          `break`<br>
+        `fi`<br>
+      `done`<br>
+      `echo "Package name: $(PackageName), version: $(PackageVersion)."`<br>
+    `displayName: 'Get package name and version'`<br>
 
 ## version parser 
 ## python-package-template
