@@ -75,3 +75,29 @@
       `echo "##vso[task.setvariable variable=PackageName]$packageName"`<br>
       `echo "##vso[task.setvariable variable=PackageVersion]$packageVersion"`<br>
     `displayName: 'Get package name and version'`<br>
+
+## Cleanup with extra debug
+
+`  - bash: |`<br>
+      `set -ex`<br>
+      `docker run --rm -v $(pwd):/opt/build -w /opt/build $(INTERMEDIATE_IMAGE) sh -c "rm -rf /opt/build/*"`<br>
+      `pwd`<br>
+      `ls -la`<br>
+      `find . -user root`<br>
+      `cat > cleanup.sh << EOF`<br>
+      `set -x`<br>
+      `ls -la`<br>
+      `find . -user root`<br>
+      `find . -user root | grep -v '^.$' | grep -v '^..$'`<br>
+      `find . -user root | grep -v '^.$' | grep -v '^..$' | xargs rm -rf`<br>
+      `ls -la`<br>
+      `EOF`<br>
+      `chmod +x cleanup.sh`<br>
+      `docker run --rm -v $(pwd):/opt/build -w /opt/build $(INTERMEDIATE_IMAGE) sh cleanup.sh`<br>
+      `# docker run --rm -v $(pwd):/opt/build -w /opt/build $(INTERMEDIATE_IMAGE) sh -c "ls -la"`<br>
+      `# docker run --rm -v $(pwd):/opt/build -w /opt/build $(INTERMEDIATE_IMAGE) sh -c "find . -user root | grep -v '^.$' | grep -v '^..$'"`<br>
+      `# docker run --rm -v $(pwd):/opt/build -w /opt/build $(INTERMEDIATE_IMAGE) sh -c "find . -user root | grep -v '^.$' | grep -v '^..$' | xargs rm -rf"`<br>
+      `echo "runIntermediateBuild: $(runIntermediateBuild)"`<br>
+      `if $runIntermediateBuild; then docker rmi $(INTERMEDIATE_IMAGE) -f ;else echo "No INTERMEDIATE_IMAGE" ;fi`<br>
+    `displayName: 'Cleanup'`<br>
+    `condition: always()`<br>
