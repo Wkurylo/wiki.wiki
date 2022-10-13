@@ -1,5 +1,16 @@
-### npm config list
+## 1. Check for npm configuration / where is looking for packages
 
-### npm config set registry https://markopolo.isbank.is/repository/npm/
+`npm config list`
 
-### remove node_modules and package-lock.json and run `npm install --force` 
+## 2. Setup npm registry to point any private registry (if required)
+
+`npm config set registry https://markopolo.isbank.is/repository/npm/`
+
+## 3. Align package with package-lock.json
+
+`remove node_modules and package-lock.json and run `npm install --force` `
+
+## Errors
+
+Check for npm packages cached [cache](https://docs.npmjs.com/cli/v8/commands/npm-cache)
+Clean cache and re-run step in point 3
