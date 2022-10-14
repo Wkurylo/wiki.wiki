@@ -9,7 +9,7 @@
 
 ## 3. Align package with package-lock.json
 
-`remove node_modules and package-lock.json and run `npm install --force` <br>
+remove **node_modules** and **package-lock.json** and run `npm install --force` <br>
 `npm show @sth/ur-client versions`
 
 ## Errors
