@@ -1,6 +1,7 @@
 ## 1. Check for npm configuration / where is looking for packages
 
 `npm config list`
+`npm config ls -l | grep registry`
 
 ## 2. Setup npm registry to point any private registry (if required)
 
@@ -9,6 +10,7 @@
 ## 3. Align package with package-lock.json
 
 `remove node_modules and package-lock.json and run `npm install --force` `
+`npm show @sth/ur-client versions`
 
 ## Errors
 
