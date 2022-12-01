@@ -22,3 +22,20 @@ Shall be:<br>
 * `gch `- choose Branch <br>
 * If u need to COPY file from Host into WSL: `cp /mnt/c/Repos/......filename.sh .` <br>
 * `code .` - Run VS Code within WSL <br>
+
+## Run Docker and parse logs:
+
+    # docker run --name systemContainer -e ENV_NAME="$ENVIRONMENT" -e RUN_TAGS="${ENVIRONMENT^^}" -e BASE_URL="https://$FQDN" $IMAGENAME
+    # docker logs -f systemContainer | awk -e '/[✖]/ {system("echo "-1" > CypressFailed.txt")}'
+
+    # if [ -f CypressFailed.txt ]; then
+    #   ERROR=$(<CypressFailed.txt)
+    #   echo "ERROR:"$ERROR
+    #   if [ "$ERROR" = "-1" ]; then
+    #     rm CypressFailed.txt
+    #     echo "##vso[task.logissue type=warning]Cypress tests in docker failed"
+    #     echo "##vso[task.complete result=SucceededWithIssues;]DONE"
+    #   fi
+    # fi
+
+    # docker rm  --force systemContainer
