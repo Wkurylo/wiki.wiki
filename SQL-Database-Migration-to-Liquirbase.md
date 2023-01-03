@@ -1,0 +1,26 @@
+## Run SQL on local machine and connect with MSSQL in docker
+
+1.  **docker run -e 'ACCEPT_EULA=Y' -e 'MSSQL_SA_PASSWORD=YourStrong!Passw0rd' -p 1433:1433 -d xxxx/mssql/server:2019-latest**
+2.  **connect to this MSSQL via Visual Studio Code**
+* Install SQl Server as extensions in VSCode
+* in VS Code: SQL Server
+>  "+" Add Connection <br>
+> localhost <br>
+> SA <br>
+> YourStrong!Passw0rd <br>
+3. Create Dummy DB
+> Right click on created connection and select "New Query" <br>
+`CREATE DATABASE RandomDB;`<br>
+`GO`
+4. Your MSSQL running in docker is ready to deploy existing SQL project. <br>
+5. Open in VS2022 Solution (.sln) file <br>
+> In the Solution Explorer, right-click on the project and select "Properties" to open the project properties window. <br>
+>  In the project properties window, navigate to the "Debug" tab <br>
+> In the "Connection String" field, enter the connection string for your local SQL Server instance. The connection string should include the server name, database name (RandomDB), and authentication credentials (username and password). <br>
+> In the Solution Explorer, right-click on the SQL project again and select "Publish". <br>
+> In the "Publish Database" window, select your local SQL Server instance as the target server, and choose the database you want to deploy to. <br>
+> Click "Publish" to deploy the project to the local SQL Server instance <br>
+6. SQL shall be deployed in your local MSSQL
+![image](https://user-images.githubusercontent.com/24981564/210357668-461425a2-1882-4396-bef8-5e28bb0a530c.png)
+
+## Generate changelog.yaml file
