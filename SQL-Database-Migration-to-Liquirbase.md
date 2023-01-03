@@ -24,6 +24,8 @@
 ![image](https://user-images.githubusercontent.com/24981564/210357668-461425a2-1882-4396-bef8-5e28bb0a530c.png)
 
 ## Generate changelog.yaml file
-1. In Database folder run: <br>
-`--url=$dbUrl --username="SA" --password="YourStrong!Passw0rd" generateChangeLog` <br>
+1. In Database folder run in Powershell: <br>
+
+`$dbUrl = "jdbc:sqlserver://localhost:1433;databaseName=RandomDB;encrypt=false"` <br>
+
 `liquibase.bat --driver=com.microsoft.sqlserver.jdbc.SQLServerDriver --classpath="C:\Users\wojciechpk\Downloads\sqljdbc_4.2\enu\jre8\sqljdbc42.jar" --changeLogFile="changelog.yaml" --url=$dbUrl --username="SA" --password="YourStrong!Passw0rd" generateChangeLog` <br>
