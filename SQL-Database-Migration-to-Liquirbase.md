@@ -17,6 +17,10 @@
 > In the Solution Explorer, right-click on the project and select "Properties" to open the project properties window. <br>
 >  In the project properties window, navigate to the "Debug" tab <br>
 > In the "Connection String" field, enter the connection string for your local SQL Server instance. The connection string should include the server name, database name (RandomDB), and authentication credentials (username and password). <br>
+> In the Solution Explorer, right-click on the SQL project again and select "Rebuild". <br> 
+Expected result:
+![image](https://user-images.githubusercontent.com/24981564/210384865-372fd5c9-f921-4172-9f6a-eb55873de4eb.png)
+
 > In the Solution Explorer, right-click on the SQL project again and select "Publish". <br>
 > In the "Publish Database" window, select your local SQL Server instance as the target server, and choose the database you want to deploy to. <br>
 > Click "Publish" to deploy the project to the local SQL Server instance <br>
