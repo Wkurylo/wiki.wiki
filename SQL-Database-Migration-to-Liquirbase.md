@@ -23,9 +23,22 @@
 6. SQL shall be deployed in your local MSSQL
 ![image](https://user-images.githubusercontent.com/24981564/210357668-461425a2-1882-4396-bef8-5e28bb0a530c.png)
 
+## Documentation: [LINK](https://docs.liquibase.com/workflows/liquibase-community/existing-project.html)
 ## Generate changelog.yaml file
 1. In Database folder run in Powershell: <br>
 
 `$dbUrl = "jdbc:sqlserver://localhost:1433;databaseName=RandomDB;encrypt=false"` <br>
 
 `liquibase.bat --driver=com.microsoft.sqlserver.jdbc.SQLServerDriver --classpath="C:\Users\wojciechpk\Downloads\sqljdbc_4.2\enu\jre8\sqljdbc42.jar" --changeLogFile="changelog.yaml" --url=$dbUrl --username="SA" --password="YourStrong!Passw0rd" generateChangeLog` <br>
+
+## inspect SQL 
+
+`liquibase.bat --driver=com.microsoft.sqlserver.jdbc.SQLServerDriver --classpath="C:\Users\wojciechpk\Downloads\sqljdbc_4.2\enu\jre8\sqljdbc42.jar" --changeLogFile="changelog.yaml" --url=$dbUrl --username="SA" --password="YourStrong!Passw0rd" changelog-sync-sql` <br>
+
+## sync 
+
+`liquibase.bat --driver=com.microsoft.sqlserver.jdbc.SQLServerDriver --classpath="C:\Users\wojciechpk\Downloads\sqljdbc_4.2\enu\jre8\sqljdbc42.jar" --changeLogFile="changelog.yaml" --url=$dbUrl --username="SA" --password="YourStrong!Passw0rd" changelog-sync` <br>
+
+## Update Liquirbase
+
+`liquibase.bat --driver=com.microsoft.sqlserver.jdbc.SQLServerDriver --classpath="C:\Users\wojciechpk\Downloads\sqljdbc_4.2\enu\jre8\sqljdbc42.jar" --changeLogFile="changelog.yaml" --url=$dbUrl --username="SA" --password="YourStrong!Passw0rd" update` <br>
