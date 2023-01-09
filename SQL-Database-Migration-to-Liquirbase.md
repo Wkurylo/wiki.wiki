@@ -27,7 +27,10 @@ Expected result:
 6. SQL shall be deployed in your local MSSQL
 ![image](https://user-images.githubusercontent.com/24981564/210357668-461425a2-1882-4396-bef8-5e28bb0a530c.png)
 
-## Documentation: [LINK](https://docs.liquibase.com/workflows/liquibase-community/existing-project.html)
+**To be chosen approach: Powerscript - apparently works better with multiple tables and views and Liquirbase CLI**
+
+# Liquirbase CLI 
+### Documentation: [LINK](https://docs.liquibase.com/workflows/liquibase-community/existing-project.html)
 ## Generate changelog.yaml file
 1. In Database folder run in Powershell: <br>
 
@@ -46,3 +49,37 @@ Expected result:
 ## Update Liquirbase
 
 `liquibase.bat --driver=com.microsoft.sqlserver.jdbc.SQLServerDriver --classpath="C:\Users\wojciechpk\Downloads\sqljdbc_4.2\enu\jre8\sqljdbc42.jar" --changeLogFile="changelog.yaml" --url=$dbUrl --username="SA" --password="YourStrong!Passw0rd" update` <br>
+
+# Powerscript
+
+1. Get into Database folder as your WD
+2. Create **database-changelog.yaml** with 1st line: "databaseChangeLog:" with files included.
+3. Base on what is in create accordingly views.yaml, tables.yaml, schemas, etc
+
+` ls . -Include tables -Attributes D -r | % { ls $_ } | % { Write-Host "- changeSet:` <br>
+     `id: table:$($_.Name) ` <br>
+     `author: autogen` <br>
+     `changes:` <br>
+         `- sqlFile:` <br>
+             `endDelimiter: /` <br>
+             `splitStatements: true` <br>
+             `path: $('.' +$_.FullName.Replace((Get-Location).Path, ''))` <br>
+             `relativeToChangelogFile:  true` <br>
+`" } *> changeset_0.yaml` <br>
+
+4. **schemas.yaml**, views.yaml, functions.yaml
+
+` ls . -Include tables -Attributes D -r | % { ls $_ } | % { Write-Host "- changeSet:` <br>
+     `id: table:$($_.Name) ` <br>
+     `author: autogen` <br>
+     `changes:` <br>
+         `- sqlFile:` <br>
+             `endDelimiter: /` <br>
+             `splitStatements: true` <br>
+             `path: $('.' +$_.FullName.Replace((Get-Location).Path, ''))` <br>
+             `relativeToChangelogFile:  true` <br>
+`" } *> schemas.yaml` <br>
+
+5. Change CREATE VIEW for CREATE OR ALTER VIEW
+6. Change CREATE FUNCTION for CREATE OR ALTER FUNCTIONS
+7. `liquibase.bat --driver=com.microsoft.sqlserver.jdbc.SQLServerDriver --classpath="C:\Users\wojciechpk\Downloads\sqljdbc_4.2\enu\jre8\sqljdbc42.jar" --changeLogFile="database-changelog.yaml" --url=$dbUrl --username="SA" --password="YourStrong!Passw0rd" update` <br>
